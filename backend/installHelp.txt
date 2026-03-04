@@ -1,0 +1,1 @@
+npm i nodemon mongoose express dotenv cors
